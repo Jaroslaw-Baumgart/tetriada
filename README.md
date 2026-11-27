@@ -1,71 +1,69 @@
-# Tetriada 🎮
 
-Tetriada is a simple Tetris-inspired game built using JavaScript and the HTML5 Canvas API. The game features different block shapes, smooth animations, and basic collision detection.
+# Tetriada
 
-## Features ✨
+A simple Tetris-inspired browser game built with vanilla JavaScript and the HTML5 Canvas API.
 
-- Classic Tetris gameplay 🎲
-- Randomly generated tetrominoes 🔄
-- Block rotation and movement ⬅️⬆️➡️⬇️
-- Score tracking 📊
-- Simple and clean design 🎨
+I created this project to practice object-oriented programming, game loops, collision detection, and rendering without using a game engine or frontend framework.
 
-## Installation & Running the Game 🚀
+## Features
 
-1. Clone the repository:
+- Randomly generated falling blocks with predefined shapes.
+- Keyboard controls for moving and rotating blocks.
+- Collision detection with board boundaries and placed blocks.
+- Automatic block placement when a collision occurs.
+- Clearing completed rows and updating the score.
+- Rendering with the HTML5 Canvas API.
 
-   ```sh
-   git clone https://github.com/your-repo/tetriada.git
-   ```
+## Tech Stack
 
-2. Open the project folder:
+- JavaScript (ES6 modules)
+- HTML5
+- Canvas API
+- CSS
 
-   ```sh
-   cd tetriada
-   ```
+No external libraries or frameworks are required.
 
-3. Open `index.html` with Live Server:
-   - Install the **Live Server** extension in VS Code (if not already installed).
-   - Right-click `index.html` and select **"Open with Live Server"**.
-   - The game will open in your default browser! 🌐
+## Screenshot
 
-## How to Play 🎮
+![Tetriada gameplay](Tetriada-1.jpg)
 
-- **Left Arrow (⬅️)** - Move block left
-- **Right Arrow (➡️)** - Move block right
-- **Up Arrow (⬆️)** - Rotate block
-- **Down Arrow (⬇️)** - Move block down faster
+## Controls
 
-## Project Structure 📁
+| Key | Action |
+| --- | --- |
+| Left Arrow | Move left |
+| Right Arrow | Move right |
+| Up Arrow | Rotate |
+| Down Arrow | Move down |
 
-```
-├── blocks.json      # Block definitions
-├── index.html       # Main HTML file
-├── script.js        # Game logic
-├── Block.js         # Block handling class
-├── Board.js         # Board management class
-├── Renderer.js      # Rendering utilities
-└── README.md        # This file
+## Running Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Jaroslaw-Baumgart/tetriada.git
+cd tetriada
 ```
 
+Start a local development server, for example using the Live Server extension in VS Code, and open `index.html`.
 
-## 📸 Screenshots
+A local server is required to load the block definitions from `blocks.json`.
 
-![Tetriada Screenshot](Tetriada-1.jpg)
+## Implementation
 
-## 👨‍💻 Author
+The game logic is divided into three main classes:
 
-Created by **Jarosław Baumgart**.
+- `Game` (`script.js`) — initializes the game, handles keyboard input, and runs the update loop.
+- `Board` (`Board.js`) — manages the game grid, collision detection, completed rows, and scoring.
+- `Block` (`Block.js`) — manages block shapes, movement, rotation, and placement.
+- `Renderer` (`Renderer.js`) — handles drawing on the canvas.
 
-## License 📜
+Block shapes and their rotation variants are defined in `blocks.json`.
 
-This project is open-source and available under the MIT License.
+## Project Status
 
-Enjoy playing Tetriada! 🎉
+This is an older learning project and is not a complete implementation of Tetris.
 
-## 📬 Contact
+The core gameplay is implemented, but some mechanics still need improvement, including rotation collision handling, game-over detection, and row-clearing logic.
 
-If you have any questions, feel free to reach out:
-
-🔗 **GitHub:** [Jaroslaw-Baumgart](https://github.com/Jaroslaw-Baumgart)  
-📧 **Email:** jaroslawbaumgart@gmail.com
+The code could also benefit from refactoring and automated tests. No further development is currently planned.
